@@ -1,0 +1,10 @@
+# scoped-claims.txt: claims that are true only with a qualifier nearby.
+#
+# Format: claim_regex<TAB>qualifier_regex[<TAB>window_chars]
+# (a TAB or two or more spaces between the fields)
+# If the claim appears without the qualifier within window characters (default 120)
+# on either side, `boulder claims` fails. Matched case-insensitively.
+# Use this for numbers that mislead when they travel alone.
+#
+# Fictional example: Jordan's 40% close-time cut covers the 4 US entities only.
+# 40%	US entities	80

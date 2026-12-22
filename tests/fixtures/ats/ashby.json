@@ -1,0 +1,17 @@
+{"jobs": [
+  {"id": "0f8fad5b-d9cb-469f-a165-70867728950e", "title": "Controller", "location": "Remote (United States)",
+   "secondaryLocations": [], "workplaceType": "Remote", "isRemote": false, "isListed": true,
+   "jobUrl": "https://jobs.ashbyhq.com/globex/0f8fad5b-d9cb-469f-a165-70867728950e",
+   "applyUrl": "https://jobs.ashbyhq.com/globex/0f8fad5b-d9cb-469f-a165-70867728950e/application",
+   "publishedAt": "2026-12-05T15:00:00.000+00:00",
+   "descriptionPlain": "Globex needs a Controller to run accounting. This role is remote, but you must reside in one of the following states: California, Washington, or Colorado.",
+   "compensation": {"compensationTierSummary": "$180K – $220K • Offers Equity"}},
+  {"id": "7c9e6679-7425-40de-944b-e07fc1f90ae7", "title": "Senior Tax Accountant", "location": "Chicago, IL",
+   "secondaryLocations": [{"location": "Columbus, OH"}], "workplaceType": "Hybrid", "isListed": true,
+   "jobUrl": "https://jobs.ashbyhq.com/globex/7c9e6679-7425-40de-944b-e07fc1f90ae7",
+   "publishedAt": "2026-12-03T15:00:00.000+00:00", "descriptionPlain": "Hybrid three days a week."},
+  {"id": "16fd2706-8baf-433b-82eb-8c7fada847da", "title": "Senior Accountant (Unlisted)", "location": "Remote",
+   "workplaceType": "Remote", "isListed": false,
+   "jobUrl": "https://jobs.ashbyhq.com/globex/16fd2706-8baf-433b-82eb-8c7fada847da",
+   "publishedAt": "2026-12-03T15:00:00.000+00:00"}
+]}

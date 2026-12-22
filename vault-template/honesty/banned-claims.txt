@@ -1,0 +1,14 @@
+# banned-claims.txt: phrases that must never appear in anything you send.
+#
+# Format: regex<TAB>reason (a TAB or two or more spaces between the fields)
+# Regular expressions (ERE syntax, which Python also reads), matched case-insensitively against every line of a
+# variant (and its PDF text when pdftotext is installed). A match fails `boulder claims`.
+# A row with only one field fails as a FORMAT error.
+# Put a claim here when you have decided it is false, overstated, under NDA, or
+# belongs to someone else. Add a line ending in lint-allow to silence one line in a variant.
+#
+# Fictional examples for Jordan Example (remove the leading "# " to activate):
+# , CPA\b|\blicensed CPA\b|\bCPA licen	Jordan is CPA-eligible, not licensed; never imply licensure
+# built the close process	the process existed; Jordan rebuilt the calendar and checklist
+# project bluebird	internal codename for the close rebuild, NDA; say "a close calendar rebuild"
+# led the Initech billing team	Jordan reconciled billing as a staff accountant; no team at Initech

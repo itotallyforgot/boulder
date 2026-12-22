@@ -1,0 +1,98 @@
+{
+  "name": "general",
+  "label": "General (bring your own domain terms)",
+  "domains_core": [],
+  "domains_adjacent": [],
+  "title_veto": [
+    "intern(?:ship)?",
+    "co-?op"
+  ],
+  "seniority_ladder": [
+    {
+      "level": "entry",
+      "terms": [
+        "junior",
+        "jr\\.?",
+        "entry[- ]level",
+        "trainee",
+        "apprentice",
+        "graduate",
+        "new grad",
+        "assistant",
+        "i"
+      ],
+      "scope": 0.25
+    },
+    {
+      "level": "mid",
+      "terms": [
+        "ii",
+        "iii",
+        "intermediate"
+      ],
+      "scope": 0.45
+    },
+    {
+      "level": "senior",
+      "terms": [
+        "senior",
+        "sr\\.?",
+        "iv"
+      ],
+      "scope": 0.6
+    },
+    {
+      "level": "lead-manager",
+      "terms": [
+        "lead",
+        "supervisor",
+        "manager",
+        "principal",
+        "staff"
+      ],
+      "scope": 0.8
+    },
+    {
+      "level": "director-plus",
+      "terms": [
+        "director",
+        "head of",
+        "vp",
+        "vice president",
+        "chief",
+        "president"
+      ],
+      "scope": 1.0
+    }
+  ],
+  "theme_tags": [
+    "execution",
+    "leadership",
+    "process improvement",
+    "customer impact",
+    "cross-functional",
+    "communication",
+    "problem solving",
+    "growth"
+  ],
+  "story_archetypes": [
+    "A conflict you resolved",
+    "A failure and what you changed",
+    "Influence without authority",
+    "A deadline you hit under pressure",
+    "A process you made faster or cheaper",
+    "Handling an unhappy customer or stakeholder",
+    "Learning something new fast",
+    "A hard call with incomplete data",
+    "Mentoring or developing someone",
+    "Your proudest result"
+  ],
+  "credentials_note": "Credentials matter a lot in some fields and barely at all in others. Put a license or certification near your name only if the postings you target ask for it.",
+  "resume_notes": [
+    "One page under about eight years of experience, two pages above that.",
+    "Lead every bullet with the result, then how you got it. Use a number whenever you have one you can defend.",
+    "Mirror the exact title words from the posting where they honestly describe your work.",
+    "Set search.domains_core in boulder.json before your first sweep: this pack ships no domain terms."
+  ],
+  "seed_boards": []
+}

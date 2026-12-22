@@ -1,0 +1,12 @@
+[
+  {"id": "a3bb189e-8bf9-3888-9912-ace4e6543002", "text": "Payroll Specialist II",
+   "categories": {"location": "Remote - US", "team": "Finance", "commitment": "Full-time"},
+   "workplaceType": "remote", "hostedUrl": "https://jobs.lever.co/initech/a3bb189e-8bf9-3888-9912-ace4e6543002",
+   "createdAt": 1796515200000, "salaryRange": {"min": 40, "max": 50, "currency": "USD", "interval": "per-hour-wage"},
+   "descriptionPlain": "Run payroll for 2,000 employees.", "lists": [{"text": "Requirements", "content": "<li>3+ years payroll</li>"}],
+   "additionalPlain": ""},
+  {"id": "b4cc290f-9cf0-4999-0023-bdf5f7654113", "text": "Senior Financial Analyst, FP&A",
+   "categories": {"location": "Reno, NV"}, "workplaceType": "on-site",
+   "hostedUrl": "https://jobs.lever.co/initech/b4cc290f-9cf0-4999-0023-bdf5f7654113",
+   "createdAt": 1796688000000, "descriptionPlain": "Budget and forecast for the product org.", "additionalPlain": "Salary: $110,000 - $130,000 annually."}
+]

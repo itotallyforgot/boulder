@@ -1,0 +1,157 @@
+{
+  "name": "tech",
+  "label": "Software and tech",
+  "domains_core": [
+    "software engineer(?:ing)?",
+    "software developer",
+    "(?:backend|back[- ]end|frontend|front[- ]end|full[- ]?stack|web) (?:engineer|developer)",
+    "platform engineer(?:ing)?",
+    "infrastructure engineer(?:ing)?",
+    "data engineer(?:ing)?",
+    "analytics engineer",
+    "data scientist",
+    "machine learning",
+    "ml engineer",
+    "ai engineer",
+    "applied scientist",
+    "research engineer",
+    "(?:mobile|ios|android) (?:engineer|developer)",
+    "product manager",
+    "product designer",
+    "ux designer",
+    "engineering manager",
+    "embedded (?:software )?engineer",
+    "(?:staff|principal|distinguished) engineer",
+    "(?:python|java|golang|go|rust|c\\+\\+|c#|\\.net|ruby|javascript|typescript|node(?:\\.js)?|react|scala|kotlin) (?:engineer|developer)"
+  ],
+  "domains_adjacent": [
+    "devops",
+    "site reliability",
+    "sre",
+    "cloud engineer",
+    "qa engineer",
+    "quality assurance",
+    "test engineer",
+    "sdet",
+    "solutions engineer",
+    "solutions architect",
+    "data analyst",
+    "technical program manager",
+    "developer advocate",
+    "developer relations",
+    "systems engineer",
+    "database administrator",
+    "dba",
+    "release engineer",
+    "build engineer",
+    "technical writer"
+  ],
+  "title_veto": [
+    "sales",
+    "intern(?:ship)?",
+    "recruit(?:er|ing)?",
+    "account executive",
+    "business development",
+    "talent"
+  ],
+  "seniority_ladder": [
+    {
+      "level": "entry",
+      "terms": [
+        "junior",
+        "jr\\.?",
+        "entry[- ]level",
+        "associate",
+        "new grad(?:uate)?",
+        "apprentice",
+        "i"
+      ],
+      "scope": 0.25
+    },
+    {
+      "level": "mid",
+      "terms": [
+        "ii",
+        "iii"
+      ],
+      "scope": 0.4
+    },
+    {
+      "level": "senior",
+      "terms": [
+        "senior",
+        "sr\\.?",
+        "iv"
+      ],
+      "scope": 0.6
+    },
+    {
+      "level": "staff",
+      "terms": [
+        "staff",
+        "lead",
+        "tech lead",
+        "(?<!product )(?<!program )(?<!project )(?<!account )(?<!office )manager",
+        "architect"
+      ],
+      "scope": 0.8
+    },
+    {
+      "level": "principal",
+      "terms": [
+        "principal",
+        "distinguished",
+        "fellow",
+        "senior manager",
+        "(?<!associate )director"
+      ],
+      "scope": 0.9
+    },
+    {
+      "level": "executive",
+      "terms": [
+        "head of",
+        "vp",
+        "vice president",
+        "cto",
+        "chief"
+      ],
+      "scope": 1.0
+    }
+  ],
+  "theme_tags": [
+    "backend",
+    "frontend",
+    "infrastructure",
+    "data",
+    "machine learning",
+    "reliability",
+    "security",
+    "developer experience",
+    "product",
+    "leadership"
+  ],
+  "story_archetypes": [
+    "Shipped under a hard deadline",
+    "Production outage you led or fixed",
+    "Design decision you'd defend (or reverse)",
+    "Disagreement with a peer or manager",
+    "Influence without authority",
+    "Paid down tech debt that blocked the roadmap",
+    "Mentored someone to their next level",
+    "Failure and what changed after",
+    "Ambiguous problem you scoped",
+    "Performance or cost win with numbers",
+    "Cross-team project you drove",
+    "Hiring or growing a team"
+  ],
+  "credentials_note": "Certifications rarely move a software screen. Shipped work, scope, and the systems you owned do. Cloud certs (AWS, GCP, Azure) help a little for platform and solutions roles; list them in Skills, not near your name.",
+  "resume_notes": [
+    "One page under about eight years of experience, two pages above that.",
+    "Each bullet: what you built or changed, the scale (users, requests, data, team size), and the result.",
+    "Name the stack in the bullet where you used it; keep the Skills section short and honest.",
+    "Management track: lead with team size, hiring, delivery, and retention. IC track: lead with systems, scope, and technical calls.",
+    "Link a GitHub or portfolio only if it's current and you'd walk an interviewer through it."
+  ],
+  "seed_boards": []
+}

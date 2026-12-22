@@ -1,0 +1,10 @@
+# canonical-numbers.txt: every number you may print.
+# token<TAB>context<TAB>source
+30%	month-end close time cut, Acme Corp 2021	canon.md#acme
+$1.2M	annual savings from vendor consolidation, Globex	canon.md#globex
+40	entities consolidated, Globex	canon.md#globex
+2,500	invoices per month, Acme Corp	canon.md#acme
+# EXEMPT
+401(k)	benefits plan name	exempt
+8	years in multi-entity close, domain-tenure matrix	canon.md#tenure
+5	entities in the 401(k) true-up review, Acme Corp	canon.md#acme

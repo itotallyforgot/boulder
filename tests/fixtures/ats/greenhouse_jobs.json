@@ -1,0 +1,20 @@
+{"jobs": [
+  {"id": 4001001, "title": "Senior Accountant", "location": {"name": "Remote - US"},
+   "absolute_url": "https://www.example.com/careers?gh_jid=4001001",
+   "first_published": "2026-12-01T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00"},
+  {"id": 4001002, "title": "Senior Accountant", "location": {"name": "New York, NY"},
+   "absolute_url": "https://www.example.com/careers?gh_jid=4001002",
+   "first_published": "2026-12-02T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00"},
+  {"id": 4001003, "title": "Accounting Manager", "location": {"name": "London, United Kingdom"},
+   "absolute_url": "https://www.example.com/careers?gh_jid=4001003",
+   "first_published": "2026-11-20T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00"},
+  {"id": 4001004, "title": "Financial Advisor", "location": {"name": "Remote - US"},
+   "absolute_url": "https://www.example.com/careers?gh_jid=4001004",
+   "first_published": "2026-11-20T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00"},
+  {"id": 4001005, "title": "Tax Manager", "location": {"name": "Remote"},
+   "absolute_url": "https://www.example.com/careers?gh_jid=4001005",
+   "first_published": "2026-11-28T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00"},
+  {"id": 4001006, "title": "Office Coordinator", "location": {"name": "Columbus, OH"},
+   "absolute_url": "https://www.example.com/careers?gh_jid=4001006",
+   "first_published": "2026-11-28T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00"}
+]}

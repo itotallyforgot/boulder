@@ -1,0 +1,5 @@
+{"id": 4001001, "title": "Senior Accountant", "location": {"name": "Remote - US"},
+ "absolute_url": "https://www.example.com/careers?gh_jid=4001001",
+ "first_published": "2026-12-01T09:00:00-05:00", "updated_at": "2026-12-20T09:00:00-05:00",
+ "content": "&lt;p&gt;Acme Corp is hiring a Senior Accountant to own the month-end close.&lt;/p&gt;&lt;p&gt;The base pay range is $95,000 &amp;ndash; $125,000 per year.&lt;/p&gt;",
+ "pay_input_ranges": [{"min_cents": 11000000, "max_cents": 14000000, "currency_type": "USD", "title": "Base"}]}

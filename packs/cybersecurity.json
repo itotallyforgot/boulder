@@ -1,0 +1,182 @@
+{
+  "name": "cybersecurity",
+  "label": "Cybersecurity",
+  "domains_core": [
+    "security engineer(?:ing)?",
+    "security analyst",
+    "security architect(?:ure)?",
+    "cyber ?security",
+    "information security",
+    "infosec",
+    "detection(?: engineer(?:ing)?| and response)?",
+    "incident response",
+    "incident responder",
+    "threat (?:intel(?:ligence)?|hunt(?:er|ing)?|detection|research(?:er)?)",
+    "application security",
+    "appsec",
+    "product security",
+    "prodsec",
+    "cloud security",
+    "soc",
+    "security operations",
+    "penetration test(?:er|ing)?",
+    "pen ?test(?:er|ing)?",
+    "red team(?:er)?",
+    "blue team",
+    "purple team",
+    "offensive security",
+    "vulnerability (?:management|research(?:er)?|analyst|engineer)",
+    "malware",
+    "forensics?",
+    "dfir",
+    "security research(?:er)?",
+    "devsecops",
+    "iam engineer",
+    "identity and access management",
+    "ciso",
+    "security (?:lead|manager|director|specialist|consultant|officer)",
+    "(?:head|director|vp|manager) of (?:information |cyber ?|product |application |cloud )?security"
+  ],
+  "domains_adjacent": [
+    "grc",
+    "governance,? risk,? (?:and |& )?compliance",
+    "compliance (?:analyst|engineer|manager|specialist)",
+    "risk (?:analyst|manager)",
+    "it audit(?:or)?",
+    "privacy (?:engineer|analyst)",
+    "trust (?:and|&) safety",
+    "fraud",
+    "security awareness",
+    "security (?:program|project) manager",
+    "fedramp",
+    "network engineer",
+    "systems administrator",
+    "site reliability",
+    "devops",
+    "cloud engineer"
+  ],
+  "title_veto": [
+    "system[- ]on[- ]chip",
+    "soc (?:design|verification|validation|integration|physical|dft|rtl|architect(?:ure)?|power|modeling|performance)",
+    "asic",
+    "fpga",
+    "rtl",
+    "silicon",
+    "(?<!information )(?<!chief )(?<!cyber )(?<!cybersecurity )security officer",
+    "security guard",
+    "loss prevention",
+    "asset protection",
+    "physical security",
+    "unarmed",
+    "armed",
+    "patrol",
+    "intern(?:ship)?",
+    "recruit(?:er|ing)?",
+    "sales",
+    "account executive"
+  ],
+  "seniority_ladder": [
+    {
+      "level": "entry",
+      "terms": [
+        "junior",
+        "jr\\.?",
+        "entry[- ]level",
+        "associate",
+        "tier ?(?:1|i)",
+        "l1",
+        "i"
+      ],
+      "scope": 0.25
+    },
+    {
+      "level": "mid",
+      "terms": [
+        "ii",
+        "iii",
+        "tier ?(?:2|ii)",
+        "l2",
+        "intermediate"
+      ],
+      "scope": 0.4
+    },
+    {
+      "level": "senior",
+      "terms": [
+        "senior",
+        "sr\\.?",
+        "tier ?(?:3|iii)",
+        "l3",
+        "iv"
+      ],
+      "scope": 0.6
+    },
+    {
+      "level": "staff",
+      "terms": [
+        "staff",
+        "lead",
+        "team lead",
+        "(?<!product )(?<!program )(?<!project )(?<!account )(?<!office )manager",
+        "architect"
+      ],
+      "scope": 0.8
+    },
+    {
+      "level": "principal",
+      "terms": [
+        "principal",
+        "distinguished",
+        "senior manager",
+        "(?<!associate )director"
+      ],
+      "scope": 0.9
+    },
+    {
+      "level": "executive",
+      "terms": [
+        "head of",
+        "vp",
+        "vice president",
+        "ciso",
+        "chief"
+      ],
+      "scope": 1.0
+    }
+  ],
+  "theme_tags": [
+    "detection engineering",
+    "incident response",
+    "threat intelligence",
+    "application security",
+    "cloud security",
+    "identity",
+    "vulnerability management",
+    "governance and compliance",
+    "security automation",
+    "leadership"
+  ],
+  "story_archetypes": [
+    "Incident you ran from first alert to postmortem",
+    "Detection you built that caught something real",
+    "Pushback from engineering on a security requirement",
+    "Risk you accepted on purpose (and how you bounded it)",
+    "Automation that took toil off analysts",
+    "Audit or compliance finding you closed",
+    "Vulnerability you found or drove to a fix",
+    "Explaining risk to an executive in plain terms",
+    "Failure: something you missed and what changed",
+    "Security program you stood up from nothing",
+    "Influence without authority across teams",
+    "Mentoring an analyst into an engineer"
+  ],
+  "credentials_note": "Cert value depends on the role. CISSP opens doors for architect, GRC, and leadership roles and some federal contracts require it. OSCP and similar hands-on certs carry weight for offensive and pen test roles. GIAC certs (GCIH, GCFA, GREM and friends) help for SOC, IR, and forensics. Cloud security certs help on cloud-heavy teams. Clearance is a hard gate: if a posting needs an active clearance you don't hold, it's a no, and many federal roles require US citizenship to even be sponsored. Put an active clearance near your name; it's often the first thing a recruiter filters on.",
+  "resume_notes": [
+    "Quantify the work: alerts per day, mean time to detect or respond, coverage against a framework like MITRE ATT&CK, vulns closed, audit findings cleared.",
+    "Name the tools you ran (SIEM, EDR, SOAR, cloud platforms) in the bullet where you used them.",
+    "Separate what you built from what you operated. Hiring managers read 'engineered' and 'monitored' very differently.",
+    "Never put customer names, incident details, or anything under NDA on a resume. Describe the shape, not the specifics.",
+    "List certifications with the year earned; drop expired ones unless the posting asks."
+  ],
+  "seed_boards": []
+}

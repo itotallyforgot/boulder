@@ -1,0 +1,30 @@
+# watch-claims.txt: inflation shapes that deserve a second look.
+#
+# Format: regex<TAB>question to answer before you keep the line
+# (a TAB or two or more spaces between the fields; a row with one field fails as FORMAT)
+# Regular expressions (ERE syntax, which Python also reads), matched case-insensitively. A match is a warning,
+# not a failure: `boulder claims` prints the question. Answer it, then keep,
+# soften, or cut the line. Add your own shapes at the bottom.
+#
+# Absolutes
+\b100 ?%	100% of what, counted how? Name the denominator or drop the absolute.
+\b(zero|no) (incidents|defects|errors|outages|findings|audit findings|exceptions|downtime)\b	Zero over what period and scope, and who measured it? Would a reference confirm it?
+\bevery (team|customer|client|system|product|region|entity|user|account|release|audit)\b	Every single one? If not, say how many out of how many.
+\ball (teams|customers|clients|systems|products|regions|entities|users|accounts|audits)\b	All of them? Count them. If it was most, give the number.
+\beliminat(ed|es|ing)\b	Fully gone, or reduced? Give before and after numbers.
+
+# Credit and ownership
+\bsingle-?handed(ly)?\b	Was nobody else involved? Name what you owned and what others did.
+\bspearhead(ed|s|ing)?\b	Spearheaded means you started and led it. Did you, or did you join it? Use the verb the canon supports.
+\bprevent(ed|s|ing)\b	Prevented what, and how do you know it would have happened without you?
+\bboard[- ]level\b|\bboard of directors\b	Did you present to the board yourself, or did your work feed someone who did?
+
+# Money and impact
+\bsav(ed|es|ing) (over |nearly |about |~)?\$	Saved money: who measured it, over what period, and is the figure in canonical-numbers.txt?
+\brevolutioniz	What changed, measured how? Replace with the actual before and after.
+\btransform(ed|s|ing)\b	Transformed from what to what? Put the measurable change in the line instead.
+
+# Adjective soup
+\bworld[- ]class\b	Says who? Cut it, or replace with the evidence.
+\bbest[- ]in[- ]class\b	Compared against what? Cut it, or name the benchmark.
+\bindustry[- ]leading\b	Leading by what measure, with what source? Cut it, or cite it.

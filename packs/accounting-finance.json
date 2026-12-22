@@ -1,0 +1,192 @@
+{
+  "name": "accounting-finance",
+  "label": "Accounting and finance",
+  "domains_core": [
+    "accountant",
+    "accounting",
+    "auditor",
+    "audit",
+    "tax",
+    "controller",
+    "fp ?& ?a",
+    "financial planning",
+    "financial analyst",
+    "finance manager",
+    "revenue (?:accounting|accountant|recognition)",
+    "technical accounting",
+    "sec reporting",
+    "external reporting",
+    "financial reporting",
+    "treasury",
+    "treasurer",
+    "cpa",
+    "general ledger",
+    "cfo",
+    "chief financial officer",
+    "(?:vp|vice president),? (?:of )?finance"
+  ],
+  "domains_adjacent": [
+    "payroll",
+    "bookkeep(?:er|ing)",
+    "accounts payable",
+    "accounts receivable",
+    "billing",
+    "credit analyst",
+    "cost analyst",
+    "budget analyst",
+    "finance",
+    "financial operations",
+    "collections"
+  ],
+  "title_veto": [
+    "sales",
+    "insurance (?:agent|sales|producer)",
+    "financial advis(?:or|er)",
+    "wealth advis(?:or|er)",
+    "financial planner",
+    "loan officer",
+    "mortgage",
+    "intern(?:ship)?",
+    "recruit(?:er|ing)?",
+    "account executive",
+    "air traffic",
+    "partner manager",
+    "customer (?:activation|success|support|experience)",
+    "account manager",
+    "product (?:designer|manager|marketing)",
+    "designer",
+    "counsel",
+    "attorney",
+    "engineer",
+    "implementation",
+    "solutions? consultant",
+    "marketing"
+  ],
+  "seniority_ladder": [
+    {
+      "level": "entry",
+      "terms": [
+        "junior",
+        "jr\\.?",
+        "entry[- ]level",
+        "clerk",
+        "trainee",
+        "assistant",
+        "i"
+      ],
+      "scope": 0.25
+    },
+    {
+      "level": "staff",
+      "terms": [
+        "staff",
+        "associate",
+        "ii"
+      ],
+      "scope": 0.35
+    },
+    {
+      "level": "senior",
+      "terms": [
+        "senior",
+        "sr\\.?",
+        "iii",
+        "in-?charge"
+      ],
+      "scope": 0.45
+    },
+    {
+      "level": "supervisor",
+      "terms": [
+        "supervisor",
+        "lead",
+        "team lead"
+      ],
+      "scope": 0.55
+    },
+    {
+      "level": "manager",
+      "terms": [
+        "(?<!product )(?<!program )(?<!project )(?<!account )(?<!office )manager"
+      ],
+      "scope": 0.65
+    },
+    {
+      "level": "senior-manager",
+      "terms": [
+        "senior manager",
+        "assistant controller",
+        "associate director"
+      ],
+      "scope": 0.75
+    },
+    {
+      "level": "director",
+      "terms": [
+        "(?<!associate )director",
+        "head of"
+      ],
+      "scope": 0.8
+    },
+    {
+      "level": "controller",
+      "terms": [
+        "(?<!assistant )controller"
+      ],
+      "scope": 0.85
+    },
+    {
+      "level": "vp",
+      "terms": [
+        "vp",
+        "vice president",
+        "chief accounting officer"
+      ],
+      "scope": 0.95
+    },
+    {
+      "level": "cfo",
+      "terms": [
+        "cfo",
+        "chief financial officer"
+      ],
+      "scope": 1.0
+    }
+  ],
+  "theme_tags": [
+    "month-end close",
+    "audit",
+    "tax",
+    "financial reporting",
+    "fp&a",
+    "revenue recognition",
+    "internal controls",
+    "systems and automation",
+    "treasury",
+    "leadership"
+  ],
+  "story_archetypes": [
+    "Audit finding you uncovered or remediated",
+    "Close deadline crisis you got through",
+    "Process you automated or shortened (close days, reconciliations)",
+    "Pushback from an auditor or regulator",
+    "Error you caught before it hit the financials",
+    "ERP or system migration you lived through",
+    "Explaining numbers to a non-finance leader",
+    "Busy season under heavy load",
+    "Control you designed or fixed",
+    "Forecast that was wrong and what you learned",
+    "Disagreement over an accounting treatment",
+    "Training or developing a junior accountant"
+  ],
+  "credentials_note": "Credentials carry real weight here. CPA is the big one for accounting, audit, and controller roles; licenses are issued by state, so list the state and keep it active. 'CPA eligible' or 'CPA candidate' is worth stating if you're on the path, with how many exam sections you've passed. CMA fits FP&A and management accounting, CIA fits internal audit, and EA fits tax. Public company roles often prefer Big 4 or audit experience.",
+  "resume_notes": [
+    "Put your license line near your name: 'Name, CPA (State, active)'. Only if the license is active; otherwise write 'CPA-eligible' or the sections passed.",
+    "Quantify the close: days to close before and after, entities consolidated, GL accounts or reconciliations owned.",
+    "Name the ERP and tools (NetSuite, SAP, Oracle, Workday Financials, BlackLine, Excel modeling) in the bullets where you used them.",
+    "State audit outcomes plainly: clean opinion, findings closed, material weaknesses remediated.",
+    "Note the scale: revenue, entities, countries, public or private, SOX environment.",
+    "Time your search around busy season: hiring slows in public accounting from January to April and picks up after."
+  ],
+  "seed_boards": []
+}

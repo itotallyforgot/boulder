@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+# never commit a real vault into this repo
+/my-vault/
+/vault/
+*.wav
+*.m4a
+*.mp3
+*.mp4

@@ -1,0 +1,33 @@
+# canonical-numbers.txt: every number you may print in outbound text, with its source.
+#
+# Format: one row per number, three fields separated by a TAB or two or more spaces:
+#   token<TAB>context<TAB>source
+# token   = the number exactly as you print it: 40%, $1.2M, 3,000, 6
+# context = what it measures, with its denominator
+# source  = the document or system that shows it (report, dashboard, offer letter,
+#           review, audit memo, system export) and who confirmed it when.
+#           Memory alone is not a source: a number you only remember stays in
+#           resume/bullet-bank.md marked `unverified` until you can name one.
+# A row with fewer than three fields fails `boulder claims` as a FORMAT error.
+#
+# `boulder claims` fails any variant that prints a number missing from this file.
+# That includes small counts (4 entities, 10 days, 2 staff): each needs a row.
+# Years 1970-2100 are exempt. Small counts are exempt only if you raise
+# "honesty": {"exempt_small_ints": N} in boulder.json (default 0).
+# Lines starting with # are comments. Remove the leading "# " to activate an example.
+# Only add a row after the user confirms the number and names its source.
+#
+# Fictional examples for Jordan Example (delete or replace with your own):
+# 7+	years in accounting, Initech 2018 to 2021 and Globex 2021 to now	domain-tenure matrix in honesty/canon.md
+# 4	US entities whose month-end close Jordan owns at Globex	Globex entity list in NetSuite, confirmed by Jordan 2026-01-10
+# 2	staff accountants Jordan leads at Globex	Globex org chart, confirmed by Jordan 2026-01-10
+# 10	business days to close before the rebuild, Globex, 4 US entities	close calendar export, FY2023
+# 6	business days to close after the rebuild, Globex, 4 US entities	close calendar export, median of the last 4 closes
+# 40%	close time cut, 10 days to 6, Globex, 4 US entities	close calendar export, FY2023 vs last 4 closes
+# 3,000	customer accounts reconciled monthly for billing at Initech	billing system account report, 2020
+
+# EXEMPT
+# Numbers that appear in a variant but are not claims (page counts, version
+# numbers in a certification name, a street number in a company name).
+# Same three-field format. Fictional example:
+# 401	part of the plan name "401(k) administration"	not a metric

@@ -1,0 +1,2 @@
+# scoped-claims.txt: claim<TAB>qualifier<TAB>window
+cut month-end close	by 30%|30%	60
