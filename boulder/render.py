@@ -175,7 +175,9 @@ def print_pdf(browser, html_path, pdf_path):
                    "--user-data-dir=" + profile, "--print-to-pdf=" + str(pdf_path),
                    html_path.resolve().as_uri()]
             try:
-                r = subprocess.run(cmd, capture_output=True, timeout=60)
+                # A print takes seconds. --headless=new can hang when macOS has no usable display
+                # (screen locked or asleep); give up fast and let the next mode try.
+                r = subprocess.run(cmd, capture_output=True, timeout=20)
             except (subprocess.TimeoutExpired, OSError) as e:
                 err = str(e)
                 continue
