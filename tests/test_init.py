@@ -4,7 +4,6 @@ import copy
 import datetime
 import io
 import json
-import os
 import re
 import shutil
 import sys
@@ -92,6 +91,7 @@ class InitTest(VaultCase):
         config.REPO_ROOT = repo
         self.dest = self.tmp / "new-vault"
 
+    @mock.patch.object(init, "_is_windows", lambda: False)  # POSIX output; Windows has its own test
     def test_creates_vault(self):
         code, out, _ = run_cmd(init, "init", self.dest, "--name", "Jordan Example")
         self.assertEqual(code, 0)
@@ -102,7 +102,7 @@ class InitTest(VaultCase):
         self.assertEqual(cfg["name"], "Jordan Example")
         self.assertIn("*.wav", (self.dest / ".gitignore").read_text())
         self.assertIn("boulder interview", out)
-        self.assertIn('BOULDER_VAULT%s"%s"' % (" = " if os.name == "nt" else "=", self.dest.resolve()), out)
+        self.assertIn('BOULDER_VAULT="%s"' % self.dest.resolve(), out)
         self.assertEqual(cfg["tool"], str(config.REPO_ROOT / "boulder.py"))
         self.assertEqual(json.loads((self.dest / "pack.json").read_text())["name"], "general")
         self.assertIn("~/.zshrc", out)
