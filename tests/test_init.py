@@ -4,6 +4,7 @@ import copy
 import datetime
 import io
 import json
+import os
 import re
 import shutil
 import sys
@@ -101,7 +102,7 @@ class InitTest(VaultCase):
         self.assertEqual(cfg["name"], "Jordan Example")
         self.assertIn("*.wav", (self.dest / ".gitignore").read_text())
         self.assertIn("boulder interview", out)
-        self.assertIn('BOULDER_VAULT="%s"' % self.dest.resolve(), out)
+        self.assertIn('BOULDER_VAULT%s"%s"' % (" = " if os.name == "nt" else "=", self.dest.resolve()), out)
         self.assertEqual(cfg["tool"], str(config.REPO_ROOT / "boulder.py"))
         self.assertEqual(json.loads((self.dest / "pack.json").read_text())["name"], "general")
         self.assertIn("~/.zshrc", out)
